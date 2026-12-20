@@ -1,8 +1,8 @@
-@font-face{font-display:swap;font-family:Jet;src:url(./fonts/0.ttf)}
-@font-face{font-display:swap;font-family:Jet;src:url(./fonts/1.ttf);font-weight:600}
-@font-face{font-display:swap;font-family:Pixel;src:url(./fonts/2.ttf)}
-@font-face{font-display:swap;font-family:Space;src:url(./fonts/3.ttf)}
-@font-face{font-display:swap;font-family:Space;src:url(./fonts/4.ttf);font-weight:700}
+@font-face{font-display:swap;font-family:Jet;src:url(./0.ttf)}
+@font-face{font-display:swap;font-family:Jet;src:url(./1.ttf);font-weight:600}
+@font-face{font-display:swap;font-family:Pixel;src:url(./2.ttf)}
+@font-face{font-display:swap;font-family:Space;src:url(./3.ttf)}
+@font-face{font-display:swap;font-family:Space;src:url(./4.ttf);font-weight:700}
 *{box-sizing:border-box}
 :root{--lime:#c7ff52;--muted:#a9afb4;--rule:#34393b;--cn:"Source Han Sans SC","PingFang SC","Microsoft Yahei",sans-serif;--mono:Jet,var(--cn);background:#0b0d0f;color:#e9ecea;font:16px Space,var(--cn);-webkit-font-smoothing:antialiased;color-scheme:dark}
 body,h1,h2,h3,h4,p,figure{margin:0}
