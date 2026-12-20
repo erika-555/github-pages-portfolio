@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>ERIKA.Z — 饶梓妍 · AI Growth & Creative Lab</title>
+<link rel="stylesheet" href="gallery.css">
+<link rel="preload" as="image" href="./media/wireframe.webp" fetchpriority="high">
+</head>
+<body id="top">
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+<symbol id="cube" viewBox="0 0 24 24"><path d="m12 1 10 5.6v11L12 23 2 17.6v-11zM2 6.6 12 12l10-5.4M12 12v11M7 4l10 5.3v5.8" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.8"/></symbol>
+<symbol id="arrow" viewBox="0 0 20 20"><path d="M3 17 17 3M4 3h13v13" stroke-width="2" stroke="currentColor" fill="none"/></symbol>
+<symbol id="down" viewBox="0 0 20 20"><path d="M10 2v16M3 11l7 7 7-7" stroke-width="2" stroke="currentColor" fill="none"/></symbol>
+<symbol id="rotate" viewBox="0 0 24 24"><path d="M6 17a9 5 0 1 1 5 1m-4-5-2 4 4 2" stroke="currentColor" stroke-width="1.65" fill="none"/></symbol>
+<symbol id="lifecycle" viewBox="0 0 24 24"><path d="M6 3h6v2h2v6h-2v2H6v-2H4V5h2zm0 2v6h6V5zM1 18h2v-3h12v3h2v4h-2v-4h-2v-1H5v1H3v4H1zm15-10h3V5h2v3h3v2h-3v3h-2v-3h-3z" fill-rule="evenodd"/></symbol>
+<symbol id="exposure" viewBox="0 0 24 24"><path d="M2 12Q12-2 22 12 12 26 2 12Z" fill="none" stroke="currentColor" stroke-width="1.65"/><circle cx="12" cy="12" r="3.4" fill="none" stroke="currentColor" stroke-width="1.65"/><path d="M11 1h2v3h-2zM3 3h2v2H3zm16 0h2v2h-2z"/></symbol>
+<symbol id="cost" viewBox="0 0 24 24"><path d="M2 4h4v3h3v3h4V7h4v4h3v3h2v3h-8v-2h3v-2h-2v-2h-1v2H8v-2H6V9H4V7H2zM2 20h20v2H2z"/></symbol>
+</svg>
+<header>
+<div id="modes"><button id="space" aria-pressed="true"><svg><use href="#cube"/></svg>空间展厅</button><button id="rows" aria-pressed="false"><svg viewBox="0 0 16 16"><path d="M0 3h16M0 8h16M0 13h16" stroke="currentColor" stroke-width="1.5"/></svg>作品列表</button></div>
+<nav><button data-info="about">关于我</button><button data-info="resume">简历</button><button data-info="contact">联系我 ↗</button></nav>
+</header>
+<main id="showroom">
+<aside><h1>Growth &amp;<br>Creative Lab<span>.</span></h1><div class="eyebrow">PROJECT INDEX　/　08</div><div id="categories"></div></aside>
+<section id="stage" aria-label="三维作品展厅，拖动或用方向键旋转" tabindex="0">
+<svg class="tracks" viewBox="0 0 1000 680" preserveAspectRatio="none" aria-hidden="true">
+<g fill="none" stroke-width=".8" stroke="currentColor"><ellipse cx="500" cy="340" rx="440" ry="258" transform="rotate(-13 500 340)"/><ellipse cx="500" cy="340" rx="430" ry="270" transform="rotate(14 500 340)" stroke-dasharray="4 7"/><path d="M500 45V635M160 340H840" stroke-dasharray="2 8"/></g></svg>
+<div id="core" aria-hidden="true"><img src="./media/wireframe.webp" alt="" width="700" height="426" fetchpriority="high"></div>
+</section>
+<div class="signature"><button data-info="about" id="avatar"></button><div><b>饶梓妍</b> <span>ZIYAN RAO</span><p>AI 产品运营 · 海外增长</p></div></div>
+<div class="tips"><svg><use href="#rotate"/></svg> Drag to Explore <i></i> <a href="#walk">向下浏览作品 ↓</a></div>
+<div class="utils"><button id="reset" title="重置视角" aria-label="重置视角">↺</button><button id="motion" aria-pressed="false">减少动态效果</button></div>
+</main>
+<section id="catalog" hidden><h2>Selected Works <sup>08</sup></h2><div id="entries"></div></section>
+<section id="walk"></section>
+<footer id="about"><div class="profile"><img id="photo" loading="lazy" decoding="async" alt="饶梓妍"><div><small>ABOUT ME　/　关于我</small><h2>饶梓妍　<span>ZIYAN RAO</span></h2><p>我从建筑与空间设计走向产品运营。本科在北京交通大学学习城乡规划，目前在中国科学院大学读研。和设计空间时观察人的动线一样，我做运营也习惯先还原用户路径：为什么来、在哪一步停下、怎样让第一次体验产生价值。过去在蚂蚁集团、转转和东方甄选的经历，让我把用户研究、内容创意、数据分析与商业目标联系起来。</p><button data-info="resume">查看简历 ↓</button>　<a href="mailto:raoziyan0812@163.com" id="mail">raoziyan0812@163.com ↗</a></div></div>
+<details id="cv"><summary>个人简历　/　RÉSUMÉ</summary><div id="cvText"></div></details><button id="up">返回空间展厅 ↑</button></footer>
+<dialog id="zoom"><button aria-label="关闭大图">×</button><img alt=""></dialog>
+<script src="content.js" defer></script><script src="gallery.js" defer></script>
+</body></html>
